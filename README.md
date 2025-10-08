@@ -1,1 +1,3 @@
-# indian-stock-market-trading-platform-web-app-666339-666368
+# Project Repository
+
+This is the initial README file for the project.
